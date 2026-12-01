@@ -1,15 +1,7 @@
-# Secrets
 .env
-
-# Generated reports
+.env.*
+!.env.example
 reports/
-
-# Python
 __pycache__/
 *.pyc
-venv/
 .venv/
-
-# IDE
-.idea/
-.DS_Store

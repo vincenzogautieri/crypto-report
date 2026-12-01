@@ -1,0 +1,23 @@
+test_api (test_report.ReportTests.test_api) ... ok
+test_bad_api (test_report.ReportTests.test_bad_api) ... ok
+test_demo_offline (test_report.ReportTests.test_demo_offline) ... INFO Saved /tmp/tmpnfrgrt5s/report_20261201T134718_661219Z_f2ff5661.json | valid 100/100 | basket return -19.0346%
+ok
+test_empty (test_report.ReportTests.test_empty) ... ok
+test_fixture (test_report.ReportTests.test_fixture) ... ok
+test_http_diagnostic (test_report.ReportTests.test_http_diagnostic) ... ok
+test_invalid (test_report.ReportTests.test_invalid) ... ok
+test_loss (test_report.ReportTests.test_loss) ... ok
+test_rank (test_report.ReportTests.test_rank) ... ok
+test_return (test_report.ReportTests.test_return) ... ok
+test_save (test_report.ReportTests.test_save) ... ok
+test_signs (test_report.ReportTests.test_signs) ... ok
+test_threshold (test_report.ReportTests.test_threshold) ... ok
+test_v3_error_status (test_report.ReportTests.test_v3_error_status) ... ok
+test_v3_keyless_response (test_report.ReportTests.test_v3_keyless_response) ... ok
+test_v3_missing_or_duplicate_usd (test_report.ReportTests.test_v3_missing_or_duplicate_usd) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.009s
+
+OK
+INFO Saved /tmp/crypto_demo_hotfix/report_20261201T134719_398841Z_ebc1c02a.json | valid 100/100 | basket return -19.0346%
